@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "format": "youmind-extension-data-v2",
-  "generatedAt": "2026-12-12T03:39:22.130Z",
-  "sourceUpdatedAt": "2026-12-12T03:39:09.341Z",
-  "packageVersion": "v2-dd2c388afb162a19",
+  "generatedAt": "2026-12-12T15:45:46.807Z",
+  "sourceUpdatedAt": "2026-12-12T15:45:33.811Z",
+  "packageVersion": "v2-6249696abf8d8360",
   "itemCount": 40078,
   "totalInSource": 40753,
   "chunkStrategy": {
@@ -33,33 +33,33 @@
       "sources": [
         {
           "sourceModel": "gpt-image-2",
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/category-bindings--gpt-image-2-a2b5cec2bcc3.json.gz",
-          "relativePath": "overlays/category-bindings/gpt-image-2-a2b5cec2bcc3.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/category-bindings--gpt-image-2-e3052983c7ba.json.gz",
+          "relativePath": "overlays/category-bindings/gpt-image-2-e3052983c7ba.json.gz",
           "itemCount": 17551,
-          "bytes": 6643704,
-          "gzipBytes": 353738,
-          "sha256": "01b9169d0c31a525e7a606535728f081b48459a0cb1c8e822f625361dbfc5700",
-          "rawSha256": "a2b5cec2bcc33887b635626895482f495288296f8c54e5b955fba717a3a8296e"
+          "bytes": 6643021,
+          "gzipBytes": 353280,
+          "sha256": "3854d5499c332437c94716cebd0637bd5da15c2463c42a9a1b09c6599e4a7520",
+          "rawSha256": "e3052983c7ba3707b7689b896b6444c8d10869560197f679fe30f55282faedfb"
         },
         {
           "sourceModel": "nano-banana-pro",
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/category-bindings--nano-banana-pro-da4cf2d0c8d8.json.gz",
-          "relativePath": "overlays/category-bindings/nano-banana-pro-da4cf2d0c8d8.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/category-bindings--nano-banana-pro-f381b2f28f95.json.gz",
+          "relativePath": "overlays/category-bindings/nano-banana-pro-f381b2f28f95.json.gz",
           "itemCount": 15790,
-          "bytes": 4869594,
-          "gzipBytes": 229848,
-          "sha256": "3ec3ff701f3b8141b1219a77d10c4869ec6f4d07cfe6317c8bf326a2a7c852a7",
-          "rawSha256": "da4cf2d0c8d86105af46307c4b87e8a2cc155337b4b07288e606191715d166b7"
+          "bytes": 4869368,
+          "gzipBytes": 229656,
+          "sha256": "0ce76c6c79ce4ad513a5d1b648724cb56fe4405427718f87d06b3e34dbec1604",
+          "rawSha256": "f381b2f28f95c827c788ed0cd81f384ced6d58c2b43e40ed9a0d1bacf4cdbe9f"
         },
         {
           "sourceModel": "seedance-2.0",
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/category-bindings--seedance-2.0-1e11f308075b.json.gz",
-          "relativePath": "overlays/category-bindings/seedance-2.0-1e11f308075b.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/category-bindings--seedance-2.0-e335163ffb28.json.gz",
+          "relativePath": "overlays/category-bindings/seedance-2.0-e335163ffb28.json.gz",
           "itemCount": 6737,
-          "bytes": 2181424,
-          "gzipBytes": 89059,
-          "sha256": "1bf32f2e387ed8167a68e8f476d71a556a273f7e35e79b5a4bd7d22360dc27f8",
-          "rawSha256": "1e11f308075b185160a5b6c0364b5cfc6d29cef25088aff1f2fe9f14baf0d69c"
+          "bytes": 2181029,
+          "gzipBytes": 89173,
+          "sha256": "88b18f0a1efd4a14473f4d236c688a33e3dcc35744df7e2659d1e573f136efcb",
+          "rawSha256": "e335163ffb28f46fb07a50fd7a639741c91ea9fc56aac6832e4cfab41d3bae86"
         }
       ]
     }
@@ -74,91 +74,91 @@
       "chunks": [
         {
           "index": 0,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--001-13440-14575-af253d0c867b.json.gz",
-          "relativePath": "chunks/gpt-image-2/001-13440-14575-af253d0c867b.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--001-13440-14575-bef2ca870ae4.json.gz",
+          "relativePath": "chunks/gpt-image-2/001-13440-14575-bef2ca870ae4.json.gz",
           "itemCount": 1000,
           "rangeStart": 13440,
           "rangeEnd": 14575,
-          "bytes": 2490046,
-          "gzipBytes": 765941,
-          "sha256": "c7473a227cdbec1b76b24a3624381bd8b0104142a82def18aac00d7134a2c4e4",
-          "rawSha256": "af253d0c867b749b27003a9e567690fdf5e3792e3259016558e31ac600816b7e"
+          "bytes": 2489995,
+          "gzipBytes": 765945,
+          "sha256": "099ec0fe13080a8ac96495c0f283a1fc4e309cfd8151f7bc963bc698ca248638",
+          "rawSha256": "bef2ca870ae4f1cc1e6a716c2e56ede7ef8e9b2998e2c8365edd9c7c0d95b8de"
         },
         {
           "index": 1,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--002-14576-15654-4fc4d58eabac.json.gz",
-          "relativePath": "chunks/gpt-image-2/002-14576-15654-4fc4d58eabac.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--002-14576-15654-c469a8973879.json.gz",
+          "relativePath": "chunks/gpt-image-2/002-14576-15654-c469a8973879.json.gz",
           "itemCount": 1000,
           "rangeStart": 14576,
           "rangeEnd": 15654,
-          "bytes": 2664956,
-          "gzipBytes": 912328,
-          "sha256": "0749ac228e4aebff1177ccc2f59594e80884353b9b4df6b8a547c1e8ca2062fb",
-          "rawSha256": "4fc4d58eabac645f5d902fd2b8bcfe8da31b2977e36fdafe5256b7a2ed9e2a19"
+          "bytes": 2664888,
+          "gzipBytes": 912323,
+          "sha256": "61b96fbfeb80f14036837abb20b6ebb22438e09e1396f31752f0d4724a717d22",
+          "rawSha256": "c469a8973879ef0d7c5d1282c81a6e51aa86f6f8a931a1d09d03bf59c2051a78"
         },
         {
           "index": 2,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--003-15655-16789-15b58f02d909.json.gz",
-          "relativePath": "chunks/gpt-image-2/003-15655-16789-15b58f02d909.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--003-15655-16789-e7ab93e7f71a.json.gz",
+          "relativePath": "chunks/gpt-image-2/003-15655-16789-e7ab93e7f71a.json.gz",
           "itemCount": 1000,
           "rangeStart": 15655,
           "rangeEnd": 16789,
-          "bytes": 2711351,
-          "gzipBytes": 927075,
-          "sha256": "2e64243775b8757ed4df6851a0c2e25f23a04fdd856158794359433eda9db70d",
-          "rawSha256": "15b58f02d9093d426110eb51c0b9a1ec4e4d83e83b88e3fa90cff2f47b745e69"
+          "bytes": 2711317,
+          "gzipBytes": 927070,
+          "sha256": "af8bd1549693260758818981ef64937028cbe22ae4ae25f7293e6eb4656d526d",
+          "rawSha256": "e7ab93e7f71a3b0dafc316b303255ed5537c7245cd4fbccae0eb46abdd3f2f74"
         },
         {
           "index": 3,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--004-16790-17954-5358c5fbb063.json.gz",
-          "relativePath": "chunks/gpt-image-2/004-16790-17954-5358c5fbb063.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--004-16790-17954-70472ea499d1.json.gz",
+          "relativePath": "chunks/gpt-image-2/004-16790-17954-70472ea499d1.json.gz",
           "itemCount": 1000,
           "rangeStart": 16790,
           "rangeEnd": 17954,
-          "bytes": 2602440,
-          "gzipBytes": 880429,
-          "sha256": "fc5421bd9c86725c27c0694baaa072b420245fb0424e8ab6c78ad555405d1569",
-          "rawSha256": "5358c5fbb063cabd5c6a846839bcbd2aee0780f2e27ecde53b0d261948570267"
+          "bytes": 2602389,
+          "gzipBytes": 880424,
+          "sha256": "447946cb1ff2562f18d5c44bc06bcd717ff50d042891229011a69a7e39333b57",
+          "rawSha256": "70472ea499d10cf4c17222ad6f13f6009fb732b7c93267ef14d3baa705056114"
         },
         {
           "index": 4,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--005-17955-19230-f37e1c23a987.json.gz",
-          "relativePath": "chunks/gpt-image-2/005-17955-19230-f37e1c23a987.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--005-17955-19230-d38019ff12cd.json.gz",
+          "relativePath": "chunks/gpt-image-2/005-17955-19230-d38019ff12cd.json.gz",
           "itemCount": 1000,
           "rangeStart": 17955,
           "rangeEnd": 19230,
-          "bytes": 2745554,
-          "gzipBytes": 918874,
-          "sha256": "a16211b0c6a77799eeb3dd08e1609540d7a13096e8fa5a2106cd2a227bf47662",
-          "rawSha256": "f37e1c23a9872bb03cc7cb4d3bc13f08d7ffc0fee2f418afd574852debfcd062"
+          "bytes": 2745503,
+          "gzipBytes": 918872,
+          "sha256": "a0168d39d786c63fb543f5bbfdd5006cd540306dd84b840ef0629a0a507f7339",
+          "rawSha256": "d38019ff12cd8383723a25db22f71a2b882695ccc12cb5bfab754ae7572f6100"
         },
         {
           "index": 5,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--006-19231-20473-583ef2c0253a.json.gz",
-          "relativePath": "chunks/gpt-image-2/006-19231-20473-583ef2c0253a.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--006-19231-20473-f33cc39994d1.json.gz",
+          "relativePath": "chunks/gpt-image-2/006-19231-20473-f33cc39994d1.json.gz",
           "itemCount": 1000,
           "rangeStart": 19231,
           "rangeEnd": 20473,
-          "bytes": 2678950,
-          "gzipBytes": 913167,
-          "sha256": "1b8a22e150338108ebd97f005c9253fb4cce1f3227ce4b923eaea58095cb69a5",
-          "rawSha256": "583ef2c0253ac5c44c51470d2848aeacd8c442f4b81e5012453e638708942896"
+          "bytes": 2678899,
+          "gzipBytes": 913169,
+          "sha256": "bbd73e806c04cc11255b901adf4dfa64cc48f583a2f50ff4578d7683a471b7c4",
+          "rawSha256": "f33cc39994d10bf8f11f2cc74646a2c9ea14aea262b67e323a28129c3ba7a130"
         },
         {
           "index": 6,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--007-20474-21659-3914f4533124.json.gz",
-          "relativePath": "chunks/gpt-image-2/007-20474-21659-3914f4533124.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--007-20474-21659-cb32256cba92.json.gz",
+          "relativePath": "chunks/gpt-image-2/007-20474-21659-cb32256cba92.json.gz",
           "itemCount": 1000,
           "rangeStart": 20474,
           "rangeEnd": 21659,
-          "bytes": 2641298,
-          "gzipBytes": 888989,
-          "sha256": "6c839c299788e095d369c14bf5d25119af231110d4c1bc4f981220c9c7f58eef",
-          "rawSha256": "3914f4533124effe0747a6cf84ecbd3491eec426921f3fb2e4b0271328e418aa"
+          "bytes": 2641196,
+          "gzipBytes": 888987,
+          "sha256": "2d0550b26c3cf3ce4b74d197fb58e88df13265e1af573ef7f564f57c80912b3c",
+          "rawSha256": "cb32256cba927e94938ea430c4db0f7cd1eb1f333aab387e0e7e60d6006b91ad"
         },
         {
           "index": 7,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--008-21660-22916-c1674b996446.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--008-21660-22916-c1674b996446.json.gz",
           "relativePath": "chunks/gpt-image-2/008-21660-22916-c1674b996446.json.gz",
           "itemCount": 1000,
           "rangeStart": 21660,
@@ -170,7 +170,7 @@
         },
         {
           "index": 8,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--009-22917-24170-683dc71a13ef.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--009-22917-24170-683dc71a13ef.json.gz",
           "relativePath": "chunks/gpt-image-2/009-22917-24170-683dc71a13ef.json.gz",
           "itemCount": 1000,
           "rangeStart": 22917,
@@ -182,7 +182,7 @@
         },
         {
           "index": 9,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--010-24171-25441-fada82b1981a.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--010-24171-25441-fada82b1981a.json.gz",
           "relativePath": "chunks/gpt-image-2/010-24171-25441-fada82b1981a.json.gz",
           "itemCount": 1000,
           "rangeStart": 24171,
@@ -194,7 +194,7 @@
         },
         {
           "index": 10,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--011-25442-26667-bce63779b3b3.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--011-25442-26667-bce63779b3b3.json.gz",
           "relativePath": "chunks/gpt-image-2/011-25442-26667-bce63779b3b3.json.gz",
           "itemCount": 1000,
           "rangeStart": 25442,
@@ -206,7 +206,7 @@
         },
         {
           "index": 11,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--012-26668-27782-a30b32b92af2.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--012-26668-27782-a30b32b92af2.json.gz",
           "relativePath": "chunks/gpt-image-2/012-26668-27782-a30b32b92af2.json.gz",
           "itemCount": 1000,
           "rangeStart": 26668,
@@ -218,7 +218,7 @@
         },
         {
           "index": 12,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--013-27783-28897-cc423bcc3996.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--013-27783-28897-cc423bcc3996.json.gz",
           "relativePath": "chunks/gpt-image-2/013-27783-28897-cc423bcc3996.json.gz",
           "itemCount": 1000,
           "rangeStart": 27783,
@@ -230,19 +230,19 @@
         },
         {
           "index": 13,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--014-28898-30064-979f0aeb2f56.json.gz",
-          "relativePath": "chunks/gpt-image-2/014-28898-30064-979f0aeb2f56.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--014-28898-30064-7ff32169168a.json.gz",
+          "relativePath": "chunks/gpt-image-2/014-28898-30064-7ff32169168a.json.gz",
           "itemCount": 1000,
           "rangeStart": 28898,
           "rangeEnd": 30064,
-          "bytes": 2680927,
-          "gzipBytes": 913801,
-          "sha256": "f48800851e1bcc3585761419e266843be8b9fe9f595bddeeedd1ea92545cc581",
-          "rawSha256": "979f0aeb2f56e485d1e9201d0b7761f6cfbb00c6d61c517e56b8d9e20e16f80f"
+          "bytes": 2680655,
+          "gzipBytes": 913798,
+          "sha256": "4ff19a073ca5551446576e2d280c149cac16642df85484c50a0613518f966f81",
+          "rawSha256": "7ff32169168a17e85da72e3ebbbf9f70ab55ec3b1eb491de68028669d57755a7"
         },
         {
           "index": 14,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--015-30065-31490-632db41fce5f.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--015-30065-31490-632db41fce5f.json.gz",
           "relativePath": "chunks/gpt-image-2/015-30065-31490-632db41fce5f.json.gz",
           "itemCount": 1000,
           "rangeStart": 30065,
@@ -254,7 +254,7 @@
         },
         {
           "index": 15,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--016-31491-32870-e1a0925c25fe.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--016-31491-32870-e1a0925c25fe.json.gz",
           "relativePath": "chunks/gpt-image-2/016-31491-32870-e1a0925c25fe.json.gz",
           "itemCount": 1000,
           "rangeStart": 31491,
@@ -266,7 +266,7 @@
         },
         {
           "index": 16,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--017-32872-34853-d7603054dd5b.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--017-32872-34853-d7603054dd5b.json.gz",
           "relativePath": "chunks/gpt-image-2/017-32872-34853-d7603054dd5b.json.gz",
           "itemCount": 1000,
           "rangeStart": 32872,
@@ -278,7 +278,7 @@
         },
         {
           "index": 17,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/gpt-image-2--018-34928-37774-314d0771fdcc.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/gpt-image-2--018-34928-37774-314d0771fdcc.json.gz",
           "relativePath": "chunks/gpt-image-2/018-34928-37774-314d0771fdcc.json.gz",
           "itemCount": 551,
           "rangeStart": 34928,
@@ -299,7 +299,7 @@
       "chunks": [
         {
           "index": 0,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--001-5-1399-efd8e94fbe80.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--001-5-1399-efd8e94fbe80.json.gz",
           "relativePath": "chunks/nano-banana-pro/001-5-1399-efd8e94fbe80.json.gz",
           "itemCount": 1000,
           "rangeStart": 5,
@@ -311,7 +311,7 @@
         },
         {
           "index": 1,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--002-1400-2791-148a9e00c617.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--002-1400-2791-148a9e00c617.json.gz",
           "relativePath": "chunks/nano-banana-pro/002-1400-2791-148a9e00c617.json.gz",
           "itemCount": 1000,
           "rangeStart": 1400,
@@ -323,7 +323,7 @@
         },
         {
           "index": 2,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--003-2792-3812-116089fa579a.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--003-2792-3812-116089fa579a.json.gz",
           "relativePath": "chunks/nano-banana-pro/003-2792-3812-116089fa579a.json.gz",
           "itemCount": 1000,
           "rangeStart": 2792,
@@ -335,7 +335,7 @@
         },
         {
           "index": 3,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--004-3813-4812-8419de40cdc5.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--004-3813-4812-8419de40cdc5.json.gz",
           "relativePath": "chunks/nano-banana-pro/004-3813-4812-8419de40cdc5.json.gz",
           "itemCount": 1000,
           "rangeStart": 3813,
@@ -347,7 +347,7 @@
         },
         {
           "index": 4,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--005-4813-5827-d6aea6c78545.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--005-4813-5827-d6aea6c78545.json.gz",
           "relativePath": "chunks/nano-banana-pro/005-4813-5827-d6aea6c78545.json.gz",
           "itemCount": 1000,
           "rangeStart": 4813,
@@ -359,7 +359,7 @@
         },
         {
           "index": 5,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--006-5828-6828-ab055c30ca10.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--006-5828-6828-ab055c30ca10.json.gz",
           "relativePath": "chunks/nano-banana-pro/006-5828-6828-ab055c30ca10.json.gz",
           "itemCount": 1000,
           "rangeStart": 5828,
@@ -371,7 +371,7 @@
         },
         {
           "index": 6,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--007-6829-7829-843c999a0870.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--007-6829-7829-843c999a0870.json.gz",
           "relativePath": "chunks/nano-banana-pro/007-6829-7829-843c999a0870.json.gz",
           "itemCount": 1000,
           "rangeStart": 6829,
@@ -383,7 +383,7 @@
         },
         {
           "index": 7,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--008-7830-8829-546fee55b898.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--008-7830-8829-546fee55b898.json.gz",
           "relativePath": "chunks/nano-banana-pro/008-7830-8829-546fee55b898.json.gz",
           "itemCount": 1000,
           "rangeStart": 7830,
@@ -395,7 +395,7 @@
         },
         {
           "index": 8,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--009-8830-9830-1decf2c76f82.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--009-8830-9830-1decf2c76f82.json.gz",
           "relativePath": "chunks/nano-banana-pro/009-8830-9830-1decf2c76f82.json.gz",
           "itemCount": 1000,
           "rangeStart": 8830,
@@ -407,7 +407,7 @@
         },
         {
           "index": 9,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--010-9831-10830-0699eb7f1231.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--010-9831-10830-0699eb7f1231.json.gz",
           "relativePath": "chunks/nano-banana-pro/010-9831-10830-0699eb7f1231.json.gz",
           "itemCount": 1000,
           "rangeStart": 9831,
@@ -419,7 +419,7 @@
         },
         {
           "index": 10,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--011-10831-11830-8269a42f057e.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--011-10831-11830-8269a42f057e.json.gz",
           "relativePath": "chunks/nano-banana-pro/011-10831-11830-8269a42f057e.json.gz",
           "itemCount": 1000,
           "rangeStart": 10831,
@@ -431,7 +431,7 @@
         },
         {
           "index": 11,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--012-11831-12917-2abcc55cf543.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--012-11831-12917-2abcc55cf543.json.gz",
           "relativePath": "chunks/nano-banana-pro/012-11831-12917-2abcc55cf543.json.gz",
           "itemCount": 1000,
           "rangeStart": 11831,
@@ -443,7 +443,7 @@
         },
         {
           "index": 12,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--013-12918-18018-bf4b2fd99a28.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--013-12918-18018-bf4b2fd99a28.json.gz",
           "relativePath": "chunks/nano-banana-pro/013-12918-18018-bf4b2fd99a28.json.gz",
           "itemCount": 1000,
           "rangeStart": 12918,
@@ -455,7 +455,7 @@
         },
         {
           "index": 13,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--014-18019-23409-783d67cf91e2.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--014-18019-23409-783d67cf91e2.json.gz",
           "relativePath": "chunks/nano-banana-pro/014-18019-23409-783d67cf91e2.json.gz",
           "itemCount": 1000,
           "rangeStart": 18019,
@@ -467,7 +467,7 @@
         },
         {
           "index": 14,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--015-23410-30078-5b8f8796c76d.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--015-23410-30078-5b8f8796c76d.json.gz",
           "relativePath": "chunks/nano-banana-pro/015-23410-30078-5b8f8796c76d.json.gz",
           "itemCount": 1000,
           "rangeStart": 23410,
@@ -479,7 +479,7 @@
         },
         {
           "index": 15,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/nano-banana-pro--016-30079-37772-1188ee00b45e.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/nano-banana-pro--016-30079-37772-1188ee00b45e.json.gz",
           "relativePath": "chunks/nano-banana-pro/016-30079-37772-1188ee00b45e.json.gz",
           "itemCount": 790,
           "rangeStart": 30079,
@@ -500,7 +500,7 @@
       "chunks": [
         {
           "index": 0,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/seedance-2.0--001-25-1996-8aab6e8c0433.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/seedance-2.0--001-25-1996-8aab6e8c0433.json.gz",
           "relativePath": "chunks/seedance-2.0/001-25-1996-8aab6e8c0433.json.gz",
           "itemCount": 1000,
           "rangeStart": 25,
@@ -512,7 +512,7 @@
         },
         {
           "index": 1,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/seedance-2.0--002-1997-3517-8e27526e42d0.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/seedance-2.0--002-1997-3517-8e27526e42d0.json.gz",
           "relativePath": "chunks/seedance-2.0/002-1997-3517-8e27526e42d0.json.gz",
           "itemCount": 1000,
           "rangeStart": 1997,
@@ -524,7 +524,7 @@
         },
         {
           "index": 2,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/seedance-2.0--003-3518-4851-1b03be5ba6b7.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/seedance-2.0--003-3518-4851-1b03be5ba6b7.json.gz",
           "relativePath": "chunks/seedance-2.0/003-3518-4851-1b03be5ba6b7.json.gz",
           "itemCount": 1000,
           "rangeStart": 3518,
@@ -536,7 +536,7 @@
         },
         {
           "index": 3,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/seedance-2.0--004-4852-6336-74f3ccd9e1d0.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/seedance-2.0--004-4852-6336-74f3ccd9e1d0.json.gz",
           "relativePath": "chunks/seedance-2.0/004-4852-6336-74f3ccd9e1d0.json.gz",
           "itemCount": 1000,
           "rangeStart": 4852,
@@ -548,7 +548,7 @@
         },
         {
           "index": 4,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/seedance-2.0--005-6337-7673-292ec24bb0a3.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/seedance-2.0--005-6337-7673-292ec24bb0a3.json.gz",
           "relativePath": "chunks/seedance-2.0/005-6337-7673-292ec24bb0a3.json.gz",
           "itemCount": 1000,
           "rangeStart": 6337,
@@ -560,7 +560,7 @@
         },
         {
           "index": 5,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/seedance-2.0--006-7674-9348-8e37a56d5837.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/seedance-2.0--006-7674-9348-8e37a56d5837.json.gz",
           "relativePath": "chunks/seedance-2.0/006-7674-9348-8e37a56d5837.json.gz",
           "itemCount": 1000,
           "rangeStart": 7674,
@@ -572,7 +572,7 @@
         },
         {
           "index": 6,
-          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-dd2c388afb162a19/seedance-2.0--007-9349-14194-4196cb46c3af.json.gz",
+          "path": "https://github.com/lucky-asd/youmind-shortcuts-data/releases/download/data-v2-6249696abf8d8360/seedance-2.0--007-9349-14194-4196cb46c3af.json.gz",
           "relativePath": "chunks/seedance-2.0/007-9349-14194-4196cb46c3af.json.gz",
           "itemCount": 737,
           "rangeStart": 9349,
@@ -586,7 +586,7 @@
     }
   ],
   "totals": {
-    "rawBytes": 112473179,
-    "gzipBytes": 33365892
+    "rawBytes": 112471195,
+    "gzipBytes": 33365340
   }
 }
